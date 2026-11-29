@@ -55,7 +55,7 @@ See `samples/essay.png`.
 ## 4. Content spec for `scripts/build_docx.js`
 
 ```bash
-npm install docx                          # once
+npm install -g docx                       # once (or npm install docx in the working folder)
 node scripts/build_docx.js spec.json out.docx
 ```
 

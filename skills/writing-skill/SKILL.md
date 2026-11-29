@@ -10,9 +10,11 @@ metadata:
 
 This skill produces official and academic documents that read well, look plain and professional, and contain no invented facts. It also produces exact technical diagrams for those documents. Every rule below is a default: the user's instructions always come first.
 
-## The rules that always apply
+## Core rules
 
-1. **The user wins, silently.** If the user, the question or the assignment asks for something different (a format, font, colour, notation, structure, length or feature), do exactly that. Do not argue, do not say that a default was overridden, and do not mention this skill, its rules or its files in the document or in your reply. Just produce what was asked.
+1. **The user wins, silently, and only where they differ.** If the user, the question or the assignment asks for something different (a format, font, colour, notation, structure, length or feature), do exactly that for that point. Everything the user did not change still follows this skill. For example, if the user asks for Arial 11, change the font and keep the rest: black text, justified body, captions, references and the structure for that document type. Do not argue, do not say that a default was overridden, and do not mention this skill, its rules or its files in the document or in your reply. Just produce what was asked.
+   - **Order of authority:** the user's latest message, then the user's earlier messages, then the assignment brief, marking guide or institution template, then this skill.
+   - **Unclear or conflicting instructions:** if two of the user's instructions contradict each other, or one could reasonably mean two different things that would change the result, ask one short question. Otherwise choose the most reasonable reading and continue.
 2. **The logic comes from the question.** Entities, relationships, facts, arguments, figures and names come only from the user's question, notes and material. The samples in `samples/` show *form only*: layout, notation and style. Never copy a sample's wording, entities, attributes, names or numbers into the user's work.
 3. **Never invent facts.** Names, ID numbers, dates, addresses, results, data, quotations and references come from the user, their material, or real sources you have checked. When something essential is missing, write a visible placeholder such as `[TO FILL: date of meeting]`, and list every placeholder when you hand the work over.
 4. **Never redesign a file the user gives you.** When editing, the file is the design spec. Change only what was asked. Follow `references/editing.md`.
@@ -43,7 +45,7 @@ For a task that combines several routes, such as a report with an ER diagram, fo
 3. **Open the matching sample** (rule 5) and read the structure for that document type in `references/writing.md`.
 4. **Write the text** to the standard in `references/writing.md`: formal, precise, detailed where detail is expected, and with no stylistic dashes.
 5. **Make any drawings** that the document type allows (`references/drawings.md`, `references/er-diagrams.md`). Check every drawing before using it.
-6. **Build the file** with the default layout in `references/layout.md`. The quickest route is to write the content as JSON and run `node scripts/build_docx.js spec.json document.docx` (it needs `npm install docx` once).
+6. **Build the file** with the default layout in `references/layout.md`. The quickest route is to write the content as JSON and run `node scripts/build_docx.js spec.json document.docx` (it needs `npm install -g docx` once).
 7. **Check it** with `references/checklists.md`: run `python3 scripts/check_docx.py document.docx`, render the document to PDF, and look at every page.
 8. **Deliver** the requested format. In a line or two, say what the document contains and list any `[TO FILL]` placeholders. Do not paste the whole document into the chat.
 

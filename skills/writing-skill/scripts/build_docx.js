@@ -1,16 +1,27 @@
 #!/usr/bin/env node
 // Build an official .docx from a JSON content spec using the skill's default layout.
 // Usage: node build_docx.js spec.json out.docx
-// Requires: npm package "docx" (npm install docx).
+// Requires: npm package "docx", installed globally (npm install -g docx) or in the current folder (npm install docx).
 // Spec format: see references/layout.md, section "Content spec".
 
 const fs = require("fs");
 const path = require("path");
-let docx;
-try { docx = require("docx"); } catch (e) {
-  console.error("Missing dependency: run `npm install docx` (in this folder or globally) and try again.");
+
+// Find docx next to this script, in the current folder, or in the global npm folder
+// (plain require() does not look in the global folder).
+function loadDocx() {
+  const attempts = [
+    () => require("docx"),
+    () => require(require.resolve("docx", { paths: [process.cwd()] })),
+    () => require(path.join(require("child_process").execSync("npm root -g", { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim(), "docx")),
+  ];
+  for (const attempt of attempts) {
+    try { return attempt(); } catch (e) { /* try the next location */ }
+  }
+  console.error("Missing dependency: run `npm install -g docx` (or `npm install docx` in the current folder) and try again.");
   process.exit(1);
 }
+const docx = loadDocx();
 const {
   Document, Packer, Paragraph, TextRun, HeadingLevel, Table, TableRow, TableCell, WidthType,
   AlignmentType, BorderStyle, ImageRun, Footer, PageNumber, VerticalAlign, LineRuleType,
