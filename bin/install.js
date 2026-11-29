@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 // Installer for the writing-skill agent skill. No dependencies: Node.js 18 or later.
 //
-//   npx github:OWNER/REPO                     interactive: pick agents, scope, confirm
-//   npx github:OWNER/REPO --agent claude-code,codex --global --yes
-//   npx github:OWNER/REPO --list              show supported agents and their folders
-//   npx github:OWNER/REPO --zip               make writing-skill.zip for apps that take uploads
-//   npx github:OWNER/REPO --uninstall         remove it again
+//   npx github:stanly-sys/Agent-writing-skill                     interactive: pick agents, scope, confirm
+//   npx github:stanly-sys/Agent-writing-skill --agent claude-code,codex --global --yes
+//   npx github:stanly-sys/Agent-writing-skill --list              show supported agents and their folders
+//   npx github:stanly-sys/Agent-writing-skill --zip               make writing-skill.zip for apps that take uploads
+//   npx github:stanly-sys/Agent-writing-skill --uninstall         remove it again
 "use strict";
 
 const fs = require("fs");
@@ -314,7 +314,7 @@ function parseArgs(argv) {
 
 function help() {
   console.log(`${c.bold("Usage")}
-  npx github:OWNER/REPO [options]
+  npx github:stanly-sys/Agent-writing-skill [options]
 
 ${c.bold("Options")}
   -a, --agent <ids>   agents to install for, comma separated (see --list), or "all"

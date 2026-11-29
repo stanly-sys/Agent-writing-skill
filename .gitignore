@@ -5,6 +5,9 @@ __pycache__/
 Thumbs.db
 desktop.ini
 
+# earlier versions and raw materials, kept on this computer only
+_originals/
+
 # files the installer and scripts create when run inside the repo
 writing-skill.zip
 *.layout.json

@@ -22,7 +22,7 @@ The agent sees everything: the rules, the reference guides, and sample images of
 Needs Node.js 18 or later.
 
 ```bash
-npx github:OWNER/REPO
+npx github:stanly-sys/Agent-writing-skill
 ```
 
 It finds the agents on your computer and lets you choose:
@@ -36,11 +36,11 @@ Restart your agent afterwards.
 Without questions:
 
 ```bash
-npx github:OWNER/REPO --agent claude-code,codex --global --yes
-npx github:OWNER/REPO --agent all --yes          # every supported agent
-npx github:OWNER/REPO --zip                      # writing-skill.zip for upload apps
-npx github:OWNER/REPO --list                     # supported agents and their folders
-npx github:OWNER/REPO --agent claude-code --uninstall --yes
+npx github:stanly-sys/Agent-writing-skill --agent claude-code,codex --global --yes
+npx github:stanly-sys/Agent-writing-skill --agent all --yes          # every supported agent
+npx github:stanly-sys/Agent-writing-skill --zip                      # writing-skill.zip for upload apps
+npx github:stanly-sys/Agent-writing-skill --list                     # supported agents and their folders
+npx github:stanly-sys/Agent-writing-skill --agent claude-code --uninstall --yes
 ```
 
 If the package is published to npm, `npx writing-skill` works the same way.
@@ -50,8 +50,8 @@ If the package is published to npm, `npx writing-skill` works the same way.
 The repository follows the standard layout, so the community [`skills` CLI](https://github.com/vercel-labs/skills) can install it for 40+ agents:
 
 ```bash
-npx skills add OWNER/REPO
-npx skills add OWNER/REPO -g -a claude-code -a codex -y
+npx skills add stanly-sys/Agent-writing-skill
+npx skills add stanly-sys/Agent-writing-skill -g -a claude-code -a codex -y
 ```
 
 ### Option 3: copy the folder
@@ -84,7 +84,7 @@ Copy `skills/writing-skill/` into your agent's skills folder and restart the age
 
 ### Option 4: apps that take uploads
 
-- **Claude.ai and Claude Desktop:** run `npx github:OWNER/REPO --zip` (or zip the `skills/writing-skill` folder yourself), then upload `writing-skill.zip` under Settings → Capabilities → Skills.
+- **Claude.ai and Claude Desktop:** run `npx github:stanly-sys/Agent-writing-skill --zip` (or zip the `skills/writing-skill` folder yourself), then upload `writing-skill.zip` under Settings → Capabilities → Skills.
 - **ChatGPT and other chat apps:** where the app accepts skills, upload the same zip. Otherwise, paste `skills/writing-skill/SKILL.md` into a Project's instructions and upload the files from `references/` and `samples/` to the Project.
 
 ## Use
@@ -182,7 +182,7 @@ The skill works without these, but its scripts use them for building and checkin
 
 ```
 bin/install.js                 the interactive installer (no dependencies)
-package.json                   makes `npx github:OWNER/REPO` run the installer
+package.json                   makes `npx github:stanly-sys/Agent-writing-skill` run the installer
 skills/writing-skill/
 ├── SKILL.md                   main instructions: rules, routing, workflow
 ├── references/
