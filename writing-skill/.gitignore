@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# files the installer and scripts create when run inside the repo
+writing-skill.zip
+*.layout.json

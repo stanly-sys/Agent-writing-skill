@@ -1,0 +1,19 @@
+// Plain black line-art defaults for Graphviz diagrams in official documents.
+// Copy these three attribute lines to the top of any digraph/graph, then add nodes and edges.
+// Render: dot -Tpng -Gdpi=300 diagram.dot -o diagram.png   (or -Tsvg)
+digraph Example {
+  graph [bgcolor="white", fontname="Times New Roman", fontsize=11, rankdir=TB, nodesep=0.4, ranksep=0.45, pad=0.1];
+  node  [shape=box, style="solid", color="black", fontcolor="black", fontname="Times New Roman", fontsize=11, penwidth=1.0, margin="0.15,0.06"];
+  edge  [color="black", fontcolor="black", fontname="Times New Roman", fontsize=10, penwidth=1.0, arrowsize=0.7];
+
+  // Example content: replace with the real diagram.
+  start   [label="Start", shape=ellipse];
+  input   [label="Collect input"];
+  check   [label="Valid?", shape=diamond];
+  process [label="Process request"];
+  finish  [label="End", shape=ellipse];
+  start -> input -> check;
+  check -> process [label=" yes"];
+  check -> input   [label=" no"];
+  process -> finish;
+}
