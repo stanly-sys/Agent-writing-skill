@@ -37,7 +37,7 @@ const SIZE = Math.round((spec.fontSize || 12) * 2);          // half-points
 const TEXT_WIDTH_PT = 487.3;                                  // A4 with 0.75 in side margins
 const TABLE_WIDTH = 9696;                                     // twips
 const BODY_LINE = 317, CELL_LINE = 278;                       // exact line heights (twips)
-const RIGHT_BLOCK_INDENT = 5040;                              // 3.5 in: start of the recipient's address block in letters
+const RIGHT_BLOCK_INDENT = 5040;                              // 3.5 in: start of the sender's address block in letters
 
 // ---------- layout constants (twips) ----------
 const ALIGN = { justify: AlignmentType.JUSTIFIED, left: AlignmentType.LEFT, right: AlignmentType.RIGHT, center: AlignmentType.CENTER };

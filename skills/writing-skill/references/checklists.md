@@ -20,7 +20,7 @@ Use the sections that apply to the task. Do not tell the user the work was check
 - [ ] A4, Times New Roman 12 pt, black text on white, justified body.
 - [ ] Headings, lists, tables, captions and page numbers follow `layout.md`.
 - [ ] No colour, shading, decorative lines, icons or borders were added.
-- [ ] Letters: sender's address first at the top left, date, recipient's block on the right, salutation, bold subject, body, closing, signature line, name, status.
+- [ ] Letters: sender's address first in the top right corner, date directly below it, one blank line, recipient's address at the left margin, salutation, bold subject, body, closing, signature line, name, status.
 - [ ] `python3 scripts/check_docx.py document.docx` prints `CLEAN`.
 - [ ] Every page was rendered and looked at: no stranded headings, figures next to their captions, no overflowing tables, no blank pages.
 

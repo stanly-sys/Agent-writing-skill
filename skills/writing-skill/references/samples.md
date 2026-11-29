@@ -20,9 +20,9 @@ What to copy: numbered headings (capitals for main, title case for sub), justifi
 
 From the top of the page down:
 
-1. **Sender's address** at the very top left, nothing above it: `P.O. Box 1234` / `City` / `Country`, one item per line.
-2. One blank line, then the **date** on the left: `29 November 2026`.
-3. One blank line, then the **recipient's address** as a left-aligned block that starts at the middle of the page (on the right half): `The Head of Department` / `Department of Engineering` / `Name of Institution` / `P.O. Box 5678` / `City`.
+1. **Sender's address** in the top right corner, nothing above it: a left-aligned block that starts at the middle of the page (on the right half), `P.O. Box 1234` / `City` / `Country`, one item per line.
+2. The **date** on the next line, in the same right-hand block: `29 November 2026`.
+3. One blank line, then the **recipient's address** back at the left margin: `The Head of Department` / `Department of Engineering` / `Name of Institution` / `P.O. Box 5678` / `City`.
 4. One blank line, then `Dear Sir or Madam,` on the left.
 5. The subject line in bold capitals on the left: `RE: REQUEST FOR LABORATORY ACCESS`.
 6. Three justified paragraphs: the purpose; the supporting facts; the requested action with its deadline and how to reach the sender.

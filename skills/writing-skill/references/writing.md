@@ -79,9 +79,9 @@ A **lab report** uses the same order, with an aim, theory, apparatus, procedure,
 
 Use the letter layout in `layout.md` and `samples/letter.png`. From top to bottom:
 
-1. **Sender's address**, at the top left. It is the first thing on the page: nothing goes above it (no reference number, no logo, no heading). It holds the postal address lines only, not the sender's name.
-2. **Date**, on the left, one blank line below the sender's address.
-3. **Recipient's address**, as a block on the right half of the page: title or name, position, organisation and postal address, one item per line.
+1. **Sender's address**, in the top right corner, as a block on the right half of the page. It is the first thing on the page: nothing goes above it (no reference number, no logo, no heading). It holds the postal address lines only, not the sender's name.
+2. **Date**, directly below the sender's address, in the same right-hand block.
+3. **Recipient's address**, after one blank line, back at the left margin: title or name, position, organisation and postal address, one item per line.
 4. **Salutation**, on the left: "Dear Mr Juma," for a named recipient, or "Dear Sir or Madam," otherwise.
 5. **Subject line**, in bold capitals: `RE: APPLICATION FOR LABORATORY ACCESS`.
 6. **Opening paragraph:** the purpose of the letter in one or two sentences.
@@ -91,7 +91,7 @@ Use the letter layout in `layout.md` and `samples/letter.png`. From top to botto
 10. **Signature block** at the bottom left: a signature line, then the sender's full name, then the sender's status or position (for example `Student`, `Manager`, `Head of Department`, or `Student, BSc Computer Science`).
 11. `Enclosure:` or `cc:` lines, if needed, below the signature block.
 
-Do not include a reference number unless the user supplies one. If they do, place it on the left directly below the date, never above the sender's address. Do not invent addresses, names, positions or contact details. Keep a letter to one page where possible.
+Do not include a reference number unless the user supplies one. If they do, place it in the right-hand block directly below the date, never above the sender's address. Do not invent addresses, names, positions or contact details. Keep a letter to one page where possible.
 
 An **application or cover letter** follows the same layout. The opening names the position or opportunity and where it was advertised. The body has two or three paragraphs matching the applicant's evidence to the stated requirements. The close says what is enclosed and when the applicant is available.
 

@@ -31,16 +31,16 @@ See `samples/letter.png`. No cover page and no page number on a one-page letter 
 
 | Part | Position and format |
 |---|---|
-| Sender's address | The very first lines of the page, at the top left. Nothing above it: no reference number, heading or logo. Left-aligned, one item per line (for example `P.O. Box 1234` / `City` / `Country`). |
-| Date | Left-aligned, one blank line (about 12 pt) below the sender's address. |
-| Recipient's address | A block on the right half of the page: left-aligned lines that start 3.5 in (5040 twips) from the left margin, about 12 pt below the date. Title or name, position, organisation and postal address, one item per line. |
+| Sender's address | The very first lines of the page, in the top right corner: a block of left-aligned lines that start 3.5 in (5040 twips) from the left margin. Nothing above it: no reference number, heading or logo. One item per line (for example `P.O. Box 1234` / `City` / `Country`). |
+| Date | In the same right-hand block, on the line directly below the sender's address. |
+| Recipient's address | One blank line (about 12 pt) below the date, back at the left margin. Title or name, position, organisation and postal address, one item per line. |
 | Salutation | Left-aligned, about 12 pt below the recipient's address. |
 | Subject line | Bold capitals, left-aligned: `RE: SUBJECT`. |
 | Body | Justified paragraphs, 5 pt before each. |
 | Closing | Left-aligned: `Yours faithfully,` or `Yours sincerely,`. |
 | Signature block | Left-aligned. About 24 pt below the closing, a signature line of dots (`………………………`), then the sender's full name, then the sender's status or position (for example `Student`, `Manager`). |
 
-A reference number appears only if the user supplies one, on the left directly below the date.
+A reference number appears only if the user supplies one, in the right-hand block directly below the date.
 
 ## 3. Essay layout
 
@@ -118,9 +118,8 @@ A formal letter (no `cover`, so numbering is off and the letter starts at the to
   "title": "Request for laboratory access",
   "pageNumbers": false,
   "blocks": [
-    { "p": "P.O. Box 1234\nCity\nCountry", "align": "left" },
-    { "p": "29 November 2026", "align": "left", "before": 12 },
-    { "p": "The Head of Department\nDepartment of Engineering\nName of Institution\nP.O. Box 5678\nCity", "block": "right", "before": 12 },
+    { "p": "P.O. Box 1234\nCity\nCountry\n29 November 2026", "block": "right" },
+    { "p": "The Head of Department\nDepartment of Engineering\nName of Institution\nP.O. Box 5678\nCity", "align": "left", "before": 12 },
     { "p": "Dear Sir or Madam,", "align": "left", "before": 12 },
     { "p": "**RE: REQUEST FOR LABORATORY ACCESS**", "align": "left" },
     { "p": "I am writing to request access to the networking laboratory from 1 to 12 December 2026 ..." },
@@ -148,7 +147,7 @@ An essay (no cover):
 Notes:
 - Leave out `cover` for letters, memos, minutes, notices and short essays. Page numbering then starts at 1 on the first page; set `"pageNumbers": false` for one-page letters.
 - `align` accepts `justify` (the default for paragraphs), `left`, `right` or `center`. Use `left` for addresses, dates, salutations, sign-offs and short label lines.
-- `"block": "right"` places a left-aligned block on the right half of the page. Use it for the recipient's address in a letter.
+- `"block": "right"` places a left-aligned block on the right half of the page. Use it for the sender's address and the date in a letter (one paragraph, with the date as its last line).
 - `"before"` (in points) on a paragraph overrides the automatic spacing above it. Use it for the gaps in a letter.
 - `references` entries are left-aligned with a 0.5 in hanging indent.
 - Table cells are left-aligned unless `"align": "justify"` is set. `widths` are relative; they are scaled to the full text width.

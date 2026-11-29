@@ -8,7 +8,7 @@ It works with Claude Code, OpenAI Codex, Gemini CLI, GitHub Copilot, Cursor, Ope
 
 - **Writes properly.** Formal, precise prose; each document type follows its correct structure. Reports explain in detail what was done, what was found and what it means. An essay stays an essay: continuous prose with no headings or diagrams unless you ask for them.
 - **Always cites.** Essays, reports and assignments end with a reference list of real sources (APA by default) unless you say otherwise. Nothing is invented: missing facts become visible `[TO FILL: …]` placeholders.
-- **Formats consistently.** A4, Times New Roman 12 pt, black text, justified body, numbered headings, plain tables, captions and page numbers, measured from a real assessed report. Letters put the sender's address at the top left, the recipient's address on the right, and end with a signature line, name and status.
+- **Formats consistently.** A4, Times New Roman 12 pt, black text, justified body, numbered headings, plain tables, captions and page numbers, measured from a real assessed report. Letters put the sender's address and the date in the top right corner, the recipient's address on the left below them, and end with a signature line, name and status.
 - **Draws exact diagrams.** Black line-art only. ER diagrams copy the notation of the included samples, take their entities and cardinalities from your question, and are checked automatically for overlapping labels and lines.
 - **Keeps your design.** When you give it an existing document to edit, it changes only what you asked and proves the rest is unchanged.
 - **You stay in charge.** Your own instructions always override the defaults, without argument.
@@ -127,7 +127,7 @@ You get a cover page, numbered sections, a methodology that explains in detail w
 
 Give your postal address, the recipient's name or title, position, organisation and address, what the letter is about, the facts that support it, what you want the reader to do, your full name, and your status (for example Student, Manager or Head of Department).
 
-The letter is laid out like this: your address in the top left corner with nothing above it, the date below it, then the recipient's address as a block on the right. Below that come the salutation, a bold subject line starting with "RE:", the body, "Yours faithfully," or "Yours sincerely,", a dotted line for your signature, your name and your status. It fits on one page where possible. There is no reference number unless you give one.
+The letter is laid out like this: your address in the top right corner with nothing above it, the date directly below it, then a blank line and the recipient's address on the left. Below that come the salutation, a bold subject line starting with "RE:", the body, "Yours faithfully," or "Yours sincerely,", a dotted line for your signature, your name and your status. It fits on one page where possible. There is no reference number unless you give one.
 
 > "Write a formal letter to the Head of Department, Department of Engineering, asking for access to the networking lab from 1 to 12 December for my final-year project. My address is P.O. Box 1234, Arusha. I am a final-year student. Sign it John Mushi."
 
@@ -164,7 +164,7 @@ Everything in this skill is a default, and your instructions always come first. 
 - "Use Harvard referencing" or "Don't include references."
 - "Put headings in the essay" or "Add a diagram to the essay."
 - "Use US Letter paper."
-- "Put the date on the right."
+- "Put the date on the left."
 
 The agent follows the request without arguing or explaining its own rules.
 

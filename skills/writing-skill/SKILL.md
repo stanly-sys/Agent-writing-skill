@@ -57,7 +57,7 @@ For a task that combines several routes, such as a report with an ER diagram, fo
 - Figures are black line-art with an italic caption below (`Figure 1: …`). Tables have their caption above (`Table 1: …`).
 - No decorative lines anywhere: no rules under headings, no separators, and nothing in the header or footer except the page number.
 - Page numbers are centred at the bottom. A cover page is unnumbered, and the first content page is 1.
-- Formal letters: the sender's address is the first thing at the top left with nothing above it, then the date, then the recipient's address as a block on the right. The letter ends with the closing, a signature line, the sender's full name and the sender's status (for example Student or Manager). See `references/layout.md`.
+- Formal letters: the sender's address is the first thing on the page, in the top right corner with nothing above it, and the date is directly below it. After one blank line, the recipient's address starts at the left margin. The letter ends with the closing, a signature line, the sender's full name and the sender's status (for example Student or Manager). See `references/layout.md`.
 
 The exact values are in `references/layout.md`.
 
