@@ -27,17 +27,23 @@ npx github:stanly-sys/Agent-writing-skill
 
 It finds the agents on your computer and lets you choose:
 
-1. **Agents** (↑/↓ to move, space to select, enter to continue). Detected agents are pre-selected. The last entry makes a `.zip` for apps that take uploads.
+1. **Agents.** Use ↑/↓ to move, space to tick or untick an agent, and Enter to continue. The last entry makes a `.zip` for apps that take uploads.
 2. **Scope**: global (every project) or the current project only.
 3. **Review and confirm.**
 
 Restart your agent afterwards.
 
+**Selecting many agents at once:**
+
+- **All the agents on your computer:** just press Enter. The agents the installer detects are already ticked.
+- **Every agent in the list:** press `a` to tick them all (press `a` again to untick them all). This also ticks the upload `.zip` at the bottom; if you don't want that file, move to it and press space to untick it before pressing Enter.
+
 Without questions:
 
 ```bash
+npx github:stanly-sys/Agent-writing-skill --yes                      # every agent found on your computer
+npx github:stanly-sys/Agent-writing-skill --agent all --yes          # every supported agent, even ones you don't have
 npx github:stanly-sys/Agent-writing-skill --agent claude-code,codex --global --yes
-npx github:stanly-sys/Agent-writing-skill --agent all --yes          # every supported agent
 npx github:stanly-sys/Agent-writing-skill --zip                      # writing-skill.zip for upload apps
 npx github:stanly-sys/Agent-writing-skill --list                     # supported agents and their folders
 npx github:stanly-sys/Agent-writing-skill --agent claude-code --uninstall --yes
